@@ -85,7 +85,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         I18n.setLang(Config.resolve(choice))
         model.retranslate()
         buildMenu()
-        UpdateEngine.shared.insertMenuItem()
+        UpdateEngine.shared.installAppMenuItem()
         window.makeFirstResponder(capture)
     }
 
